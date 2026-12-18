@@ -32,3 +32,10 @@ devops-git-workflow/
 
 ## Author
 DevOps Internship - Task 4
+
+## Git Workflow Implementation
+
+- Feature branch development
+- Development branch integration
+- Pull Request-based merging
+- Version tagging
